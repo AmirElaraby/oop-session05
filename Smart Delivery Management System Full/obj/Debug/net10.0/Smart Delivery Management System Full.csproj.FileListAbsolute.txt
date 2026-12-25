@@ -1,0 +1,16 @@
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.exe
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.deps.json
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.runtimeconfig.json
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.runtimeconfig.dev.json
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.dll
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\bin\Debug\net10.0\Smart Delivery Management System Full.pdb
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.AssemblyInfoInputs.cache
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.AssemblyInfo.cs
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.csproj.CoreCompileInputs.cache
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.dll
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\refint\Smart Delivery Management System Full.dll
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.pdb
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart Delivery Management System Full.genruntimeconfig.cache
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\ref\Smart Delivery Management System Full.dll
+C:\Users\Meroo Elaraby\source\repos\Smart Delivery Management System Full\Smart Delivery Management System Full\obj\Debug\net10.0\Smart De.A33B0CD8.Up2Date

@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\iinsurable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\iinsurable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|c:\\users\\meroo elaraby\\source\\repos\\smart delivery management system full\\smart delivery management system full\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7666FBAE-3FDD-ABE6-D70D-C431E5C19675}|Smart Delivery Management System Full\\Smart Delivery Management System Full.csproj|solutionrelative:smart delivery management system full\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\DeliveryCenter.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryCenter.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\DeliveryCenter.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAADwv1wAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:45.334Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryReport.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryReport.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\DeliveryReport.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryReport.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\DeliveryReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:35.829Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\InternationalShipment.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\InternationalShipment.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\InternationalShipment.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAADwvz4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:26.61Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\ExpressShipment.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\ExpressShipment.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\ExpressShipment.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvy4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:16.767Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\StandardShipment.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\StandardShipment.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\StandardShipment.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:11:08.626Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Shipment.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\Shipment.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Shipment.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\Shipment.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAuwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:10:59.013Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Driver.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\Driver.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Driver.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\Driver.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:10:48.035Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IInsurable.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\IInsurable.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\IInsurable.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\IInsurable.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\IInsurable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:10:35.839Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITrackable.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\ITrackable.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\ITrackable.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\ITrackable.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\ITrackable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:10:22.601Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\DeliveryAddress.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:10:04.416Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Program.cs",
+              "RelativeDocumentMoniker": "Smart Delivery Management System Full\\Program.cs",
+              "ToolTip": "C:\\Users\\Meroo Elaraby\\source\\repos\\Smart Delivery Management System Full\\Smart Delivery Management System Full\\Program.cs",
+              "RelativeToolTip": "Smart Delivery Management System Full\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T20:09:05.315Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
